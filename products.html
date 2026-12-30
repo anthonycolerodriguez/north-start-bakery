@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery - Products</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -51,6 +52,19 @@
                 <li>Medium Cakes - $35 to $55</li>
                 <li>Custom Cakes - Starting at $60</li>
             </ul>
+        </section>
+
+        <section>
+            <h2>Favorite Bakery Product</h2>
+            <label for="favorite">Select your favorite product:</label>
+            <select id="favorite">
+                <option value="">Select a product</option>
+                <option value="Bread">Bread</option>
+                <option value="Pastries">Pastries</option>
+                <option value="Cakes">Cakes</option>
+            </select>
+            <button type="button" id="saveFavorite">Save Favorite</button>
+            <p id="favoriteMessage" aria-live="polite"></p>
         </section>
     </main>
 

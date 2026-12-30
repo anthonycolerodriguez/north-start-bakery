@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery - Contact</title>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -24,7 +25,7 @@
     <main>
         <section>
             <h2>Inquiry and Preorder Request</h2>
-            <form action="#" method="get">
+            <form id="requestForm" action="#" method="get">
                 <fieldset>
                     <legend>Customer Request Information</legend>
 
@@ -65,6 +66,7 @@
                     <button type="submit">Submit Request</button>
                 </fieldset>
             </form>
+            <p id="requestMessage" aria-live="polite"></p>
         </section>
 
         <section>
